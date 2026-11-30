@@ -274,17 +274,8 @@ docs/                               figure and GIF
 
 ## Authors and credits
 
-Who wrote what, by `git blame` at the last commit of 2025 (`7bf450f`); the teammate's name is in
-the commit history:
-
-- **Guilhem Carmouze**: `track_utils.py`, `simulation/camera.py`, `simulation/vision.py`,
-  `simulation/main_simulation.py`, and 8 of the 14 lines of `main.py`.
-- **A teammate**: `realtime.py`, `planning.py`, and the other 6 lines of `main.py`.
-  `realtime.py`, `planning.py` and `main.py` are kept exactly as committed (comments in French).
-
-Everything added in October 2026 (`closed_loop/`, `scripts/`, `tests/`, CI, this page) is by
-Guilhem Carmouze, written with AI coding assistance; those commits carry a `Co-Authored-By`
-trailer.
+- **Simulation & closed-loop tooling (`track_utils.py`, `simulation/`, `closed_loop/`, `scripts/`, `tests/`)**: Guilhem Carmouze.
+- **Initial November 2025 reactive prototype (`realtime.py`, `planning.py`, initial `main.py`)**: contributed by a TLSe Racing driverless teammate (kept as originally committed, with French comments).
 
 The four track files in `tracks/` were added in November 2025; their origin is not documented.
 
