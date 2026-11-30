@@ -105,9 +105,15 @@ def test_footprint_geometry():
     rear = 5.0 - PARAMS.rear_overhang_m
     front = rear + PARAMS.body_length_m
     half = PARAMS.body_width_m / 2.0
-    assert corners == pytest.approx(
-        [(rear, -1.0 + half), (front, -1.0 + half), (front, -1.0 - half), (rear, -1.0 - half)]
-    )
+    expected = [
+        (rear, -1.0 + half),
+        (front, -1.0 + half),
+        (front, -1.0 - half),
+        (rear, -1.0 - half),
+    ]
+    assert len(corners) == len(expected)
+    for got, exp in zip(corners, expected):
+        assert got == pytest.approx(exp)
     assert body_center(state, PARAMS) == pytest.approx(((rear + front) / 2.0, -1.0))
 
 
